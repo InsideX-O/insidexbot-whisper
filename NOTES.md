@@ -1,1 +1,1 @@
-XBot 26.12.10: viewer facts by topic, bot engagement block, stream report blocks, one style for all windows, unified version numbers
+XBot 26.12.11: voice commands, own links open inside the app, fewer background requests
