@@ -1,1 +1,1 @@
-XBot 1.2.0: New viewer profile in the chat window, live line to the server, one style for chat windows, quick moderation by right click
+XBot 26.12.10: viewer facts by topic, bot engagement block, stream report blocks, one style for all windows, unified version numbers
