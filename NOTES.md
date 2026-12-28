@@ -1,1 +1,1 @@
-XBot 26.12.12: cleaner look, new installer, OLED background, new icon
+XBot 26.12.13: 26.12.13: две колонки в виджете чата, значки Twitch, одинаковый вид сообщений
