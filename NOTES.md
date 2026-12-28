@@ -1,1 +1,1 @@
-XBot 26.12.14: Чат Twitch и VK сам возвращается после обрыва, ширина виджета чата, «Две колонки» в настройках
+XBot 26.12.15: unified look for all sections, chat search and events strip, new settings and icons
