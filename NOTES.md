@@ -1,1 +1,1 @@
-XBot 26.12.16: OBS player letter spacing, model list stays open, chat toolbar, pairing block, viewers page
+XBot 26.12.17: 26.12.17: новый значок, связанные профили, ярлыки в цвет темы, проверка обновлений раз в час
