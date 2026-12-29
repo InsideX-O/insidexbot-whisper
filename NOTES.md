@@ -1,1 +1,1 @@
-XBot 26.12.17: 26.12.17: новый значок, связанные профили, ярлыки в цвет темы, проверка обновлений раз в час
+XBot 26.12.18: VK login, invite bot, new login windows, InsideX theme first
